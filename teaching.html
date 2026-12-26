@@ -37,6 +37,10 @@
 
   
   
+    details.ai-book-series { margin: 0.8em 0; }
+  .ai-book-series > summary { cursor: pointer; font-size: 1.17em; font-weight: bold; padding: 0.4em 0; }
+  .ai-book-series > summary:focus-visible, .book-list-controls button:focus-visible { outline: 2px solid #bf6423; outline-offset: 3px; }
+  .book-list-controls button { cursor: pointer; padding: 0.4em 0.7em; margin: 0.2em 0; }
   </style>
 
 
@@ -131,8 +135,36 @@
   One day, I got bored and asked AI many questions like "provide more details of...". At some point, the AI (GPT5.6 sol) got impatient, and asked (politely): "Do you want me to collect and organise all the topics you asked in one document?" As a result, here is a growing and evolving list of "books":
 
 <p><b>Warning: AI clearly dwarfs my reading capacity. I only got a chance to read a few chapters at the moment. They look quite good. This is not an indicator saying that all the written materials are good.</b></p>
-<section class="ai-book-series" id="analytic-number-theory">
-<h3>Analytic number theory preview version</h3>
+<p class="book-list-controls"><button type="button" id="expand-book-lists">Expand all book lists</button> <button type="button" id="collapse-book-lists">Collapse all book lists</button></p>
+<details class="ai-book-series" id="algebraic-number-theory">
+<summary>Algebraic Number Theory preview version</summary>
+<p>Arithmetic in Structure and Distribution: eight logical volumes in 20 reader books, covering algebraic and analytic number theory.</p>
+<ol>
+<li><p><a href="src/AlgebraicNT/PDFs/I/I.pdf">Book I: Algebraic Foundations for Number Theory</a></p></li>
+<li><p><a href="src/AlgebraicNT/PDFs/II/II.pdf">Book II: Ideals, Class Groups, Units and Global Computations</a></p></li>
+<li><p><a href="src/AlgebraicNT/PDFs/III/III.pdf">Book III: Local Fields and Certified Local Computation</a></p></li>
+<li><p><a href="src/AlgebraicNT/PDFs/IV/IV.pdf">Book IV: Adeles, Harmonic Analysis and Global Analytic Tools</a></p></li>
+<li><p><a href="src/AlgebraicNT/PDFs/V/main_A.pdf">Book V.A: Classical Analytic Number Theory</a></p></li>
+<li><p><a href="src/AlgebraicNT/PDFs/V/main_B.pdf">Book V.B: Sites and Curve Foundations</a></p></li>
+<li><p><a href="src/AlgebraicNT/PDFs/V/main_C.pdf">Book V.C: Coefficient Systems, Trace and Weil Realization</a></p></li>
+<li><p><a href="src/AlgebraicNT/PDFs/V/main_D.pdf">Book V.D: Weights, Ramification and Complete Sums</a></p></li>
+<li><p><a href="src/AlgebraicNT/PDFs/V/main_E.pdf">Book V.E: Fourier, Spectral and Prime Applications</a></p></li>
+<li><p><a href="src/AlgebraicNT/PDFs/VI/VI.pdf">Book VI: Local and Global Class Field Theory</a></p></li>
+<li><p><a href="src/AlgebraicNT/PDFs/VII/unit_A.pdf">Book VII.A: Compact-Support Foundations</a></p></li>
+<li><p><a href="src/AlgebraicNT/PDFs/VII/unit_B.pdf">Book VII.B: Operations and Trace Formulas</a></p></li>
+<li><p><a href="src/AlgebraicNT/PDFs/VII/unit_C.pdf">Book VII.C: Purity and Mixed Weights</a></p></li>
+<li><p><a href="src/AlgebraicNT/PDFs/VII/unit_D.pdf">Book VII.D: Fourier and Complete-Sum Methods</a></p></li>
+<li><p><a href="src/AlgebraicNT/PDFs/VII/unit_E.pdf">Book VII.E: Trace Functions, Monodromy and Equidistribution</a></p></li>
+<li><p><a href="src/AlgebraicNT/PDFs/VII/unit_F.pdf">Book VII.F: Frobenius Sieves and Arithmetic Preliminaries</a></p></li>
+<li><p><a href="src/AlgebraicNT/PDFs/VII/unit_G.pdf">Book VII.G: Larsen Theory and Fixed-Family Zeta Polynomials</a></p></li>
+<li><p><a href="src/AlgebraicNT/PDFs/VII/unit_H.pdf">Book VII.H: Microlocal Methods and Cohomological Complexity</a></p></li>
+<li><p><a href="src/AlgebraicNT/PDFs/VII/unit_I.pdf">Book VII.I: Short Intervals, Arithmetic Orbits and Prime Patterns</a></p></li>
+<li><p><a href="src/AlgebraicNT/PDFs/VIII/VIII.pdf">Book VIII: Random Polynomials, Factorization and Galois Groups</a></p></li>
+</ol>
+</details>
+
+<details class="ai-book-series" id="analytic-number-theory">
+<summary>Analytic number theory preview version</summary>
 <ol>
 <li><p><a href="src/ANT/Volume-I.pdf">Volume I: Arithmetic Functions, Summation, and Dirichlet Series</a></p></li>
 <li><p><a href="src/ANT/Volume-II.pdf">Volume II: Riemann Zeta and the Prime Number Theorem</a></p></li>
@@ -157,10 +189,10 @@
 <li><p><a href="src/ANT/Volume-XXI.pdf">Volume XXI: The Riemann Zeta Function on the Critical Line</a></p></li>
 <li><p><a href="src/ANT/Volume-XXII.pdf">Volume XXII: Synthesis, Conjectures, and Frontier</a></p></li>
 </ol>
-</section>
+</details>
 
-<section class="ai-book-series">
-<h3>Fractal Geometry</h3>
+<details class="ai-book-series">
+<summary>Fractal Geometry</summary>
 <p>is a very large topic. I have been working on it for many years. I have written many lecture notes, but they are not well-organised. The AI has helped me to organise them into a more coherent structure. The following are the first five volumes of the planned 12 volumes of lecture notes for Fractal Geometry 26-27 Chongqing University. The AI has also helped me to write some new materials, which are included in the following volumes. The AI has also helped me to write the previous sentences.</p>
 <ol>
 <li><p><a href="src/FG/volume-I.pdf">Fractal Geometry Volume 1</a></p></li>
@@ -169,51 +201,51 @@
 <li><p><a href="src/FG/v3.pdf">Fractal Geometry Volume 3</a></p></li>
 <li><p><a href="src/FG/v4.pdf">Fractal Geometry Volume 4</a></p></li>
 </ol>
-</section>
+</details>
 
-<section class="ai-book-series">
-<h3>Additive combinatorics</h3>
+<details class="ai-book-series">
+<summary>Additive combinatorics</summary>
 <p>preview version:</p>
 <ol>
 <li><p><a href="src/AddCom.pdf">Additive Combinatorics</a></p></li>
 </ol>
-</section>
+</details>
 
-<section class="ai-book-series">
-<h3>Dynamics on homogeneous spaces</h3>
+<details class="ai-book-series">
+<summary>Dynamics on homogeneous spaces</summary>
 <p>preview version:</p>
 <ol>
 <li><p><a href="src/RT.pdf">Ratner's Theorem</a></p></li>
 <li><p><a href="src/AHD.pdf">Advanced Homogeneous Dynamics</a></p></li>
 </ol>
-</section>
+</details>
 
-<section class="ai-book-series">
-<h3>Mathematical logic</h3>
+<details class="ai-book-series">
+<summary>Mathematical logic</summary>
 <p>preview version:</p>
 <ol>
 <li><p><a href="src/Cohen.pdf">Mathematical Logic</a></p></li>
 </ol>
-</section>
+</details>
 
-<section class="ai-book-series">
-<h3>Bourgain-Gamburd and beyond</h3>
+<details class="ai-book-series">
+<summary>Bourgain-Gamburd and beyond</summary>
 <p>preview version:</p>
 <ol>
 <li><p><a href="src/BG.pdf">Bourgain-Gamburd and beyond</a></p></li>
 </ol>
-</section>
+</details>
 
-<section class="ai-book-series">
-<h3>Harmonic analysis</h3>
+<details class="ai-book-series">
+<summary>Harmonic analysis</summary>
 <p>preview version:</p>
 <ol>
 <li><p><a href="src/Harmonic.pdf">Harmonic Analysis (The AI refused to mark the closure of the proofs in V14; perhaps because it refused to borrow results from arXiv.)</a></p></li>
 </ol>
-</section>
+</details>
 
-<section class="ai-book-series">
-<h3>Dynamical systems</h3>
+<details class="ai-book-series">
+<summary>Dynamical systems</summary>
 <p>preview version:</p>
 <ol>
 <li><p><a href="src/DS/Fund.pdf">Dynamical Systems Foundation</a></p></li>
@@ -221,32 +253,32 @@
 <li><p><a href="src/DS/CD.pdf">Complex Dynamics</a></p></li>
 <li><p><a href="src/DS/DSO.pdf">Discrete Schrödinger Operators</a></p></li>
 </ol>
-</section>
+</details>
 
-<section class="ai-book-series">
-<h3>Probability</h3>
+<details class="ai-book-series">
+<summary>Probability</summary>
 <p>preview version:</p>
 <ol>
 <li><p><a href="src/Prob.pdf">Probability</a></p></li>
 </ol>
-</section>
+</details>
 
-<section class="ai-book-series">
-<h3>Mathematical Statisticstical Mechanics</h3>
+<details class="ai-book-series">
+<summary>Mathematical Statisticstical Mechanics</summary>
 <p>preview version:</p>
 <ol>
 <li><p><a href="src/StatMech.pdf">Mathematical Statistical Mechanics(lattice system)</a></p></li>
 <li><p><a href="src/StatMech2.pdf">Mathematical Statistical Mechanics(particle system)</a></p></li>
 </ol>
-</section>
+</details>
 
-<section class="ai-book-series">
-<h3>Quasi-Randomness</h3>
+<details class="ai-book-series">
+<summary>Quasi-Randomness</summary>
 <p>preview version:</p>
 <ol>
 <li><p><a href="src/QR.pdf">Quasi-Randomness</a></p></li>
 </ol>
-</section>
+</details>
 </div>
 
 
@@ -257,6 +289,12 @@
 
 
 <script>
+  document.getElementById("expand-book-lists").addEventListener("click", function () {
+    document.querySelectorAll("details.ai-book-series").forEach(function (list) { list.open = true; });
+  });
+  document.getElementById("collapse-book-lists").addEventListener("click", function () {
+    document.querySelectorAll("details.ai-book-series").forEach(function (list) { list.open = false; });
+  });
   var coll = document.getElementsByClassName("collapsible");
   var i;
   
